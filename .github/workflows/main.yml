@@ -33,3 +33,5 @@ jobs:
 
     - name: Run tests
       run: mvn test
+
+#comment: This workflow is triggered on pushes and pull requests to the main branch. It checks out the code, sets up JDK 17, caches Maven dependencies, builds the project, and runs tests.
